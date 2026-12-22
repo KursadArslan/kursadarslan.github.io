@@ -1,0 +1,946 @@
+{
+ "sema": 1,
+ "guncelleme": "2026-12-22T17:14:44.109Z",
+ "site": {
+  "adres": "https://kursadarslan.github.io"
+ },
+ "profil": {
+  "unvan": "Arş. Gör.",
+  "ad": "Kürşad Arslan",
+  "gorev": "Araştırma Görevlisi - Bilgisayar Mühendisi",
+  "kurum": "Bandırma Onyedi Eylül Üniversitesi",
+  "birim": "Mühendislik ve Doğa Bilimleri Fakültesi, Yazılım Mühendisliği Bölümü",
+  "tanitim": "",
+  "foto": "",
+  "alanlar": [
+   "Yapay zeka",
+   "Talep tahmini",
+   "Zaman serileri",
+   "Bilgisayarlı görü",
+   "Bilgisayar yazılımı"
+  ],
+  "epostalar": [
+   "karslan [at] bandirma.edu.tr",
+   "kursadarslan34 [at] gmail.com"
+  ],
+  "ofis": "Mühendislik ve Doğa Bilimleri Fakültesi, Zemin Kat",
+  "baglantilar": [
+   {
+    "id": "b105",
+    "ad": "YÖK Akademik",
+    "url": "https://akademik.yok.gov.tr/AkademikArama/AkademisyenGorevOgrenimBilgileri?islem=direct&authorId=A9B3A43C7F3147CC"
+   },
+   {
+    "id": "b106",
+    "ad": "Web of Science",
+    "url": "https://www.webofscience.com/wos/author/record/KFB-5289-2024"
+   },
+   {
+    "id": "b107",
+    "ad": "Scopus",
+    "url": "https://www.scopus.com/authid/detail.uri?authorId=58672719400"
+   },
+   {
+    "id": "b108",
+    "ad": "Google Scholar",
+    "url": "https://scholar.google.com/citations?user=XnPSN6wAAAAJ&hl=tr"
+   },
+   {
+    "id": "b109",
+    "ad": "ResearchGate",
+    "url": "https://www.researchgate.net/profile/Kursad-Arslan-2"
+   },
+   {
+    "id": "b110",
+    "ad": "DergiPark",
+    "url": "https://dergipark.org.tr/tr/pub/@kursadarslan"
+   },
+   {
+    "id": "b111",
+    "ad": "BANÜ Rehber",
+    "url": "https://rehber.bandirma.edu.tr/karslan"
+   },
+   {
+    "id": "b112",
+    "ad": "GitHub",
+    "url": "https://github.com/kursadarslan"
+   },
+   {
+    "id": "b113",
+    "ad": "ORCID",
+    "url": "https://orcid.org/0000-0001-8477-0819"
+   },
+   {
+    "id": "b114",
+    "ad": "LinkedIn",
+    "url": "https://www.linkedin.com/in/kursadarslan1/"
+   },
+   {
+    "id": "b115",
+    "ad": "Academia.edu",
+    "url": "https://sakarya.academia.edu/KursadArslan"
+   }
+  ]
+ },
+ "egitim": [
+  {
+   "id": "e1",
+   "derece": "Doktora",
+   "baslangic": "2023",
+   "bitis": "",
+   "kurum": "Bandırma Onyedi Eylül Üniversitesi",
+   "birim": "Fen Bilimleri Enstitüsü, Bilgisayar Mühendisliği Ana Bilim Dalı",
+   "danisman": "Emrah Dönmez"
+  },
+  {
+   "id": "e2",
+   "derece": "Yüksek lisans",
+   "baslangic": "2020",
+   "bitis": "2023",
+   "kurum": "Sakarya Üniversitesi",
+   "birim": "Fen Bilimleri Enstitüsü, Bilgisayar ve Bilişim Mühendisliği Ana Bilim Dalı",
+   "danisman": "Muhammed Fatih Adak, Mustafa Akpınar"
+  },
+  {
+   "id": "e3",
+   "derece": "Lisans",
+   "baslangic": "2016",
+   "bitis": "2020",
+   "kurum": "İnönü Üniversitesi",
+   "birim": "Mühendislik Fakültesi, Bilgisayar Mühendisliği",
+   "danisman": "Abdullah Erhan Akkaya"
+  }
+ ],
+ "duyurular": [],
+ "dersler": [
+  {
+   "id": "c004",
+   "slug": "vy",
+   "kod": "YMM 2123",
+   "ad": "Veri Yapıları",
+   "tur": "Laboratuvar dersi",
+   "donem": "2025-2026 Güz",
+   "guncel": false,
+   "gizli": false,
+   "aciklama": "",
+   "duyurular": [
+    {
+     "id": "d001",
+     "metin": "Dosyalara @ogr.bandirma.edu.tr uzantılı kurumsal e-posta adresiniz ile erişebilirsiniz.",
+     "url": ""
+    },
+    {
+     "id": "d002",
+     "metin": "Uygulama grup listesine buradan ulaşabilirsiniz.",
+     "url": "https://drive.google.com/file/d/1zBZLQ8iuvuxu4KoyjtPoYCKwYsmVOSdT/view?usp=sharing"
+    },
+    {
+     "id": "d003",
+     "metin": "Uygulama takvimine buradan ulaşabilirsiniz.",
+     "url": "https://drive.google.com/file/d/1hhhUYBOlfNrrzRSsybmk7i2uUpjWrEAX/view?usp=sharing"
+    }
+   ],
+   "haftalar": [
+    {
+     "id": "h005",
+     "baslik": "Gerekli Yazılımlar",
+     "aciklama": "",
+     "gizli": false,
+     "materyaller": [
+      {
+       "id": "m006",
+       "ad": "Java Development Kit - JDK 19.0.1 - Linux Desktop Version",
+       "url": "https://www.oracle.com/java/technologies/downloads/#jdk19-linux"
+      },
+      {
+       "id": "m007",
+       "ad": "Java Development Kit - JDK 19.0.1 - macOS Desktop Version",
+       "url": "https://www.oracle.com/java/technologies/downloads/#jdk19-mac"
+      },
+      {
+       "id": "m008",
+       "ad": "Java Development Kit - JDK 19.0.1 - Windows Desktop Version",
+       "url": "https://www.oracle.com/java/technologies/downloads/#jdk19-windows"
+      },
+      {
+       "id": "m009",
+       "ad": "Apache NetBeans IDE",
+       "url": "https://netbeans.apache.org/download/index.html"
+      },
+      {
+       "id": "m010",
+       "ad": "Tercihen Online Java Derleyicisi",
+       "url": "https://www.onlinegdb.com/online_java_compiler#"
+      }
+     ]
+    },
+    {
+     "id": "h011",
+     "baslik": "Uygulama 1: Introduction-Pointer-Implementation",
+     "aciklama": "",
+     "gizli": false,
+     "materyaller": [
+      {
+       "id": "m012",
+       "ad": "C++/Pointer-Implementation",
+       "url": "https://drive.google.com/drive/folders/1R-vKveY7ki6negXPK3mJenFkCI9dOMc2?usp=sharing"
+      }
+     ]
+    },
+    {
+     "id": "h013",
+     "baslik": "Uygulama 2: Sabit (Static) Dizi Veri Yapısı ve Uygulamaları",
+     "aciklama": "",
+     "gizli": false,
+     "materyaller": [
+      {
+       "id": "m014",
+       "ad": "JAVA e-Kitap",
+       "url": "https://drive.google.com/file/d/16rkbJkC24CenhVyVaUS_3A8XG013hKut/view?usp=sharing"
+      },
+      {
+       "id": "m015",
+       "ad": "Java/CRUD-Implementation",
+       "url": "https://drive.google.com/drive/folders/1J_raU84EBnRpi3UTXFa0ZVtqjDdK6O6p?usp=sharing"
+      },
+      {
+       "id": "m016",
+       "ad": "Uygulama Notu",
+       "url": "https://drive.google.com/file/d/19AiLk3uReK9MVCeySJv-NoLqVlZJ5Vfc/view?usp=sharing"
+      }
+     ]
+    },
+    {
+     "id": "h017",
+     "baslik": "Uygulama 3: Bağlı Liste Veri Yapısı Tanımı, Özellikleri ve Uygulamaları",
+     "aciklama": "",
+     "gizli": false,
+     "materyaller": [
+      {
+       "id": "m018",
+       "ad": "Bağlı Liste-Implementation",
+       "url": "https://drive.google.com/drive/folders/1bwycWn0_WqwjivVzllGS8gPk1MV1I_4M?usp=drive_link"
+      }
+     ]
+    },
+    {
+     "id": "h019",
+     "baslik": "Uygulama 4: Yığın Veri Yapısı Tanımı, Özellikleri ve Uygulamaları",
+     "aciklama": "",
+     "gizli": false,
+     "materyaller": [
+      {
+       "id": "m020",
+       "ad": "Yığın-Implementation",
+       "url": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c023",
+   "slug": "nyp3",
+   "kod": "YMM 2222",
+   "ad": "Nesne Yönelimli Programlama III",
+   "tur": "Laboratuvar dersi",
+   "donem": "2024-2025 Bahar",
+   "guncel": false,
+   "gizli": false,
+   "aciklama": "",
+   "duyurular": [
+    {
+     "id": "d021",
+     "metin": "Dosyalara @ogr.bandirma.edu.tr uzantılı kurumsal e-posta adresiniz ile erişebilirsiniz.",
+     "url": ""
+    },
+    {
+     "id": "d022",
+     "metin": "Uygulama grup listesine buradan ulaşabilirsiniz.",
+     "url": "https://drive.google.com/file/d/12Dt6P9_NP_YIv4Bs9YpdJdwKH0DmyfMM/view?usp=drive_link"
+    }
+   ],
+   "haftalar": [
+    {
+     "id": "h024",
+     "baslik": "01 - Python’da Temel Kavramlar ve Özellikler",
+     "aciklama": "",
+     "gizli": false,
+     "materyaller": [
+      {
+       "id": "m025",
+       "ad": "Temel tanımlamalar ve uygulamaları",
+       "url": "https://drive.google.com/file/d/12LwmWUSWbz0MYlBdheEZ-0F4aSJTvaJM/view?usp=sharing"
+      }
+     ]
+    },
+    {
+     "id": "h026",
+     "baslik": "02 - Fonksiyonlar",
+     "aciklama": "",
+     "gizli": false,
+     "materyaller": [
+      {
+       "id": "m027",
+       "ad": "Fonksiyon tanımlama, kullanımı ve uygulamaları",
+       "url": "https://drive.google.com/file/d/1RumV6Zk67Cjr6uriSipv1APEkKxxXvKl/view?usp=sharing"
+      }
+     ]
+    },
+    {
+     "id": "h028",
+     "baslik": "03 - Liste, Tuple, Dictionary, Koşul-Döngü Yapıları",
+     "aciklama": "",
+     "gizli": false,
+     "materyaller": [
+      {
+       "id": "m029",
+       "ad": "Liste, tuple, dictionary, koşul-döngü yapıları ve uygulamaları",
+       "url": "https://drive.google.com/file/d/1SyyUAaFNgROViOU-gapnNp_SYBCEb9WY/view?usp=sharing"
+      }
+     ]
+    },
+    {
+     "id": "h030",
+     "baslik": "04 - Nesne Yönelimli Programlama Kavramları",
+     "aciklama": "",
+     "gizli": false,
+     "materyaller": [
+      {
+       "id": "m031",
+       "ad": "Part-1: Modül aktarımı, Class ve Constructor",
+       "url": "https://drive.google.com/drive/folders/1B-K5vL5TvOqDKjjFB7fpbLtiH7q3cIwQ?usp=sharing"
+      },
+      {
+       "id": "m032",
+       "ad": "Part-2: Encapsulation, Inheritance",
+       "url": "https://drive.google.com/drive/folders/1HKtndPNNCFtTqj9qTKZNswMA5tXHNfa3?usp=sharing"
+      },
+      {
+       "id": "m033",
+       "ad": "Tüm kodlar: OOP",
+       "url": "https://drive.google.com/drive/folders/1xVJxtXW3kBwLbV4ioWMINGZ8SBZ2Rk8r?usp=drive_link"
+      }
+     ]
+    },
+    {
+     "id": "h034",
+     "baslik": "05 - Proje Ödevi",
+     "aciklama": "",
+     "gizli": false,
+     "materyaller": [
+      {
+       "id": "m035",
+       "ad": "Proje ve Uygulama Takvimi",
+       "url": "https://drive.google.com/file/d/1xeVhgJanrq_Mv4OD3eVfKx4VN-YbGOMA/view?usp=sharing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c047",
+   "slug": "yz2",
+   "kod": "YMM 4222",
+   "ad": "Yapay Zeka II",
+   "tur": "Laboratuvar dersi",
+   "donem": "2024-2025 Bahar",
+   "guncel": false,
+   "gizli": false,
+   "aciklama": "",
+   "duyurular": [
+    {
+     "id": "d046",
+     "metin": "Dosyalara @ogr.bandirma.edu.tr uzantılı kurumsal e-posta adresiniz ile erişebilirsiniz.",
+     "url": ""
+    }
+   ],
+   "haftalar": [
+    {
+     "id": "h048",
+     "baslik": "Öğrenci Grupları",
+     "aciklama": "",
+     "gizli": false,
+     "materyaller": [
+      {
+       "id": "m049",
+       "ad": "Grup listesi",
+       "url": "https://drive.google.com/file/d/12CVhbPA8K-paU8xdvAA5N7a-VuaR_6lP/view?usp=drive_link"
+      }
+     ]
+    },
+    {
+     "id": "h050",
+     "baslik": "01 - Çok Katmanlı Sinir Ağları",
+     "aciklama": "",
+     "gizli": false,
+     "materyaller": [
+      {
+       "id": "m051",
+       "ad": "Çok katmanlı sinir ağları ile XOR işleminin çözümü örneği",
+       "url": "https://drive.google.com/file/d/1BFnVGSvoS-NQUInOrYyZbno3sYcly-Nf/view?usp=sharing"
+      }
+     ]
+    },
+    {
+     "id": "h036",
+     "baslik": "03 - Sezgisel Algoritmalar: Karınca Kolonisi Algoritması",
+     "aciklama": "",
+     "gizli": true,
+     "materyaller": [
+      {
+       "id": "m037",
+       "ad": "Karınca kolonisi algoritması ve uygulaması: GSP çözümü örneği",
+       "url": "https://drive.google.com/drive/folders/1UFzGJx091ve7omHY8RUsxHElSjQ3VAkn?usp=sharing"
+      }
+     ]
+    },
+    {
+     "id": "h038",
+     "baslik": "04 - Tek Katmanlı Yapay Sinir Ağı",
+     "aciklama": "",
+     "gizli": true,
+     "materyaller": [
+      {
+       "id": "m039",
+       "ad": "AND-NAND işlemlerinin tek katmanlı sinir ağları ile çözümü örneği",
+       "url": "https://drive.google.com/drive/folders/1Z7QdYwbk1vxACTJiT3fGUyzRoqut08PM?usp=sharing"
+      }
+     ]
+    },
+    {
+     "id": "h040",
+     "baslik": "05 - Çok Katmanlı Yapay Sinir Ağı",
+     "aciklama": "",
+     "gizli": true,
+     "materyaller": [
+      {
+       "id": "m041",
+       "ad": "XOR işleminin çok katmanlı sinir ağları ile çözümü örneği",
+       "url": "https://drive.google.com/drive/folders/1Z8kIQTM2H_SdTXO3aSN34qNerhlCW_Dv?usp=sharing"
+      }
+     ]
+    },
+    {
+     "id": "h042",
+     "baslik": "06 - Generative Adversarial Networks (GAN) - Çekişmeli Üretici Ağlar",
+     "aciklama": "",
+     "gizli": true,
+     "materyaller": [
+      {
+       "id": "m043",
+       "ad": "GAN mimarisi ile sentetik veri üretimi: Sayısal ve görüntü verileri örneği",
+       "url": "https://drive.google.com/drive/folders/1ZUEWj5DmQLfNcw4aiHjvXYZC64crNIho?usp=sharing"
+      }
+     ]
+    },
+    {
+     "id": "h044",
+     "baslik": "07 - Proje Analiz Rapor Şablonu",
+     "aciklama": "",
+     "gizli": true,
+     "materyaller": [
+      {
+       "id": "m045",
+       "ad": "Rapor şablonunu buradan indirip doldurabilirsiniz.",
+       "url": "https://docs.google.com/document/d/1ZPVjwUn2J0LMTGr1BYE5rRSHX59KYrvV/edit?usp=sharing&ouid=102571526981262618419&rtpof=true&sd=true"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c054",
+   "slug": "nyp2",
+   "kod": "YMM 2122",
+   "ad": "Nesne Yönelimli Programlama II",
+   "tur": "Laboratuvar dersi",
+   "donem": "2024-2025 Güz",
+   "guncel": false,
+   "gizli": false,
+   "aciklama": "",
+   "duyurular": [
+    {
+     "id": "d052",
+     "metin": "Dosyalara @ogr.bandirma.edu.tr uzantılı kurumsal e-posta adresiniz ile erişebilirsiniz.",
+     "url": ""
+    },
+    {
+     "id": "d053",
+     "metin": "Uygulama grup listesine buradan ulaşabilirsiniz.",
+     "url": "https://drive.google.com/file/d/1EMOZQ-pYy1kQt_MQPqLCsVpMsl4e662I/view?usp=sharing"
+    }
+   ],
+   "haftalar": [
+    {
+     "id": "h055",
+     "baslik": "Hafta 2",
+     "aciklama": "",
+     "gizli": false,
+     "materyaller": [
+      {
+       "id": "m056",
+       "ad": "01-İstisna Yönetimi/Koleksiyonlar",
+       "url": "https://drive.google.com/file/d/1Tpcc4Rlufd9IqVeriTW5cemaaZ8EY-8R/view?usp=sharing"
+      },
+      {
+       "id": "m057",
+       "ad": "02-Doküman-ArrayListler Part-1",
+       "url": "https://drive.google.com/file/d/1Thi3kengP25JqGspvqGHFk0CB9rxAtz5/view?usp=sharing"
+      },
+      {
+       "id": "m058",
+       "ad": "03-Doküman-ArrayListler Part-2",
+       "url": "https://drive.google.com/file/d/1TlN00ZO_myW7yoBQ9BrKruL42Om95FML/view?usp=sharing"
+      },
+      {
+       "id": "m059",
+       "ad": "04-Lab Föyü",
+       "url": "https://drive.google.com/file/d/1EnYlBqU6u34GPz63xPHiLAU3DYvcAumW/view?usp=sharing"
+      }
+     ]
+    },
+    {
+     "id": "h060",
+     "baslik": "Hafta 3",
+     "aciklama": "",
+     "gizli": false,
+     "materyaller": [
+      {
+       "id": "m061",
+       "ad": "01-Uygulama ve Cevaplar/ArrayList Kullanımı",
+       "url": "https://drive.google.com/file/d/1-1jnBRHx7B-c0HMUc0OFNvddl6QGk1ES/view?usp=sharing"
+      }
+     ]
+    },
+    {
+     "id": "h062",
+     "baslik": "Hafta 4",
+     "aciklama": "",
+     "gizli": false,
+     "materyaller": [
+      {
+       "id": "m063",
+       "ad": "01-Uygulama ve Cevaplar/Sınıf ve Nesne Kavramları",
+       "url": "https://docs.google.com/document/d/1-vXuCyEf4jOFdA_3p-NhEdkAe7FtXK4q/edit?usp=sharing&ouid=102571526981262618419&rtpof=true&sd=true"
+      },
+      {
+       "id": "m064",
+       "ad": "02-Doküman-Sınıf ve Nesne Kavramları",
+       "url": "https://drive.google.com/file/d/10CRmPjFol2j7uYy3P_NyGwaUk82XebYH/view?usp=sharing"
+      }
+     ]
+    },
+    {
+     "id": "h065",
+     "baslik": "Hafta 5",
+     "aciklama": "",
+     "gizli": false,
+     "materyaller": [
+      {
+       "id": "m066",
+       "ad": "01-Uygulama ve Cevaplar/Sınıf ve Nesne Kavramları",
+       "url": "https://docs.google.com/document/d/16SSf-RgA55xMyIlNyYQrmwkiJ2XOjMZF/edit?usp=sharing&ouid=102571526981262618419&rtpof=true&sd=true"
+      },
+      {
+       "id": "m067",
+       "ad": "02-Doküman-Sınıf ve Nesne Kavramları",
+       "url": "https://drive.google.com/file/d/17bwqagvb43gAssOLTc3wTROND2De2XUI/view?usp=sharing"
+      }
+     ]
+    },
+    {
+     "id": "h068",
+     "baslik": "Hafta 6",
+     "aciklama": "",
+     "gizli": false,
+     "materyaller": [
+      {
+       "id": "m069",
+       "ad": "01-Uygulama ve Cevaplar/Static Sınıflar/Metotlar",
+       "url": "https://docs.google.com/document/d/17ba4JLI96LtXBb16-xNUWVJ-h0V98GdZ/edit?usp=sharing&ouid=102571526981262618419&rtpof=true&sd=true"
+      },
+      {
+       "id": "m070",
+       "ad": "02-Doküman-Soyut/Interface/UML Diyagramları",
+       "url": "https://drive.google.com/file/d/1ZYsKAJbzN-gVWj0Q-94l-pAxBRhJjK9c/view?usp=sharing"
+      }
+     ]
+    },
+    {
+     "id": "h071",
+     "baslik": "Hafta 7",
+     "aciklama": "",
+     "gizli": false,
+     "materyaller": [
+      {
+       "id": "m072",
+       "ad": "01-Uygulama ve Cevaplar/Interface/Sınıf Tasarımı/Polimorfizm",
+       "url": "https://docs.google.com/document/d/1Q84SN49uYu69UhYx0_wvB4wpEXHbCuCD/edit?usp=sharing&ouid=102571526981262618419&rtpof=true&sd=true"
+      },
+      {
+       "id": "m073",
+       "ad": "02-Doküman-UML Diyagramları - Devamı",
+       "url": "https://drive.google.com/file/d/1ZaBe0V0WgpaLTcijt4Ny3fQ4qmlMGQ8q/view?usp=sharing"
+      }
+     ]
+    },
+    {
+     "id": "h074",
+     "baslik": "Hafta 8",
+     "aciklama": "",
+     "gizli": false,
+     "materyaller": [
+      {
+       "id": "m075",
+       "ad": "01-Uygulama ve Cevaplar/Delegate (Temsilci) Kullanımı",
+       "url": "https://docs.google.com/document/d/1XphU5T-PiLQ9YdwPX-uNmvhaKXBl7Y0B/edit?usp=sharing&ouid=102571526981262618419&rtpof=true&sd=true"
+      }
+     ]
+    },
+    {
+     "id": "h076",
+     "baslik": "Hafta 9",
+     "aciklama": "",
+     "gizli": false,
+     "materyaller": [
+      {
+       "id": "m077",
+       "ad": "01-Uygulama ve Cevaplar/Olaylar (Events) Kullanımı",
+       "url": "https://docs.google.com/document/d/1ZtGyFPA2f-1x6yzHRazKar3vgAUpo130/edit?usp=sharing&ouid=102571526981262618419&rtpof=true&sd=true"
+      }
+     ]
+    },
+    {
+     "id": "h078",
+     "baslik": "Hafta 10",
+     "aciklama": "",
+     "gizli": false,
+     "materyaller": [
+      {
+       "id": "m079",
+       "ad": "01-Uygulama ve Cevaplar/UML Uygulama",
+       "url": "https://docs.google.com/document/d/1exOEHHrZSQymsp6-sYtPjy8NYOw_1-4e/edit?usp=sharing&ouid=102571526981262618419&rtpof=true&sd=true"
+      }
+     ]
+    },
+    {
+     "id": "h080",
+     "baslik": "Hafta 11",
+     "aciklama": "",
+     "gizli": false,
+     "materyaller": [
+      {
+       "id": "m081",
+       "ad": "01-Uygulama ve Cevaplar/Generic Sınıflar",
+       "url": "https://docs.google.com/document/d/1lXQ61MHqZ5Af10zzQ5JwWBT_kyybpxz2/edit?usp=sharing&ouid=102571526981262618419&rtpof=true&sd=true"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c084",
+   "slug": "yz1",
+   "kod": "YMM 4122",
+   "ad": "Yapay Zeka I",
+   "tur": "Laboratuvar dersi",
+   "donem": "2024-2025 Güz",
+   "guncel": false,
+   "gizli": false,
+   "aciklama": "",
+   "duyurular": [
+    {
+     "id": "d082",
+     "metin": "Dosyalara @ogr.bandirma.edu.tr uzantılı kurumsal e-posta adresiniz ile erişebilirsiniz.",
+     "url": ""
+    },
+    {
+     "id": "d083",
+     "metin": "Uygulama grup listesine buradan ulaşabilirsiniz.",
+     "url": "https://drive.google.com/file/d/1EQ9zsv5DsutzZtrtPWA1wq_Zf8115c1-/view?usp=sharing"
+    }
+   ],
+   "haftalar": [
+    {
+     "id": "h085",
+     "baslik": "Uygulama 1",
+     "aciklama": "",
+     "gizli": false,
+     "materyaller": [
+      {
+       "id": "m086",
+       "ad": "01-Basit Doğrusal Regresyon",
+       "url": "https://drive.google.com/file/d/10cRVzZGCD5e13ogALCIDZs2HWLD_ubeq/view?usp=sharing"
+      },
+      {
+       "id": "m087",
+       "ad": "02-Çoklu Regresyon",
+       "url": "https://drive.google.com/file/d/1K6LL45S1HQnqUXo9qQzr86Lh_X6_RZ7v/view?usp=sharing"
+      },
+      {
+       "id": "m088",
+       "ad": "03-Veri Seti-Part1",
+       "url": "https://drive.google.com/file/d/10aCJ088pZCownABi6W8g38nfg_II2Lh7/view?usp=sharing"
+      },
+      {
+       "id": "m089",
+       "ad": "04-Veri Seti-Part2",
+       "url": "https://drive.google.com/file/d/1KB2tUiaZGOxLL4TvVr2luopuCtm4Ixqh/view?usp=sharing"
+      }
+     ]
+    },
+    {
+     "id": "h090",
+     "baslik": "Uygulama 2",
+     "aciklama": "",
+     "gizli": false,
+     "materyaller": []
+    }
+   ]
+  },
+  {
+   "id": "c092",
+   "slug": "ipt",
+   "kod": "YZM 2224",
+   "ad": "İleri Programlama Teknikleri",
+   "tur": "Laboratuvar dersi",
+   "donem": "2021-2022 Bahar",
+   "guncel": false,
+   "gizli": false,
+   "aciklama": "",
+   "duyurular": [
+    {
+     "id": "d091",
+     "metin": "Dosyalara @ogr.bandirma.edu.tr uzantılı kurumsal e-posta adresiniz ile erişebilirsiniz.",
+     "url": ""
+    }
+   ],
+   "haftalar": [
+    {
+     "id": "h093",
+     "baslik": "Hafta 1",
+     "aciklama": "",
+     "gizli": false,
+     "materyaller": []
+    },
+    {
+     "id": "h094",
+     "baslik": "Hafta 2",
+     "aciklama": "",
+     "gizli": false,
+     "materyaller": []
+    },
+    {
+     "id": "h095",
+     "baslik": "Hafta 3",
+     "aciklama": "",
+     "gizli": false,
+     "materyaller": []
+    },
+    {
+     "id": "h096",
+     "baslik": "Hafta 4",
+     "aciklama": "",
+     "gizli": false,
+     "materyaller": []
+    },
+    {
+     "id": "h097",
+     "baslik": "Hafta 5",
+     "aciklama": "",
+     "gizli": false,
+     "materyaller": []
+    },
+    {
+     "id": "h098",
+     "baslik": "Hafta 6",
+     "aciklama": "",
+     "gizli": false,
+     "materyaller": []
+    },
+    {
+     "id": "h099",
+     "baslik": "Hafta 7",
+     "aciklama": "",
+     "gizli": false,
+     "materyaller": []
+    },
+    {
+     "id": "h100",
+     "baslik": "Hafta 10",
+     "aciklama": "",
+     "gizli": false,
+     "materyaller": []
+    },
+    {
+     "id": "h101",
+     "baslik": "Hafta 11",
+     "aciklama": "",
+     "gizli": false,
+     "materyaller": []
+    },
+    {
+     "id": "h102",
+     "baslik": "Hafta 12",
+     "aciklama": "",
+     "gizli": false,
+     "materyaller": []
+    },
+    {
+     "id": "h103",
+     "baslik": "Hafta 13",
+     "aciklama": "",
+     "gizli": false,
+     "materyaller": []
+    },
+    {
+     "id": "h104",
+     "baslik": "Hafta 14",
+     "aciklama": "",
+     "gizli": false,
+     "materyaller": []
+    }
+   ]
+  }
+ ],
+ "yayinlar": [
+  {
+   "id": "y5",
+   "gizli": false,
+   "tur": "uluslararasi-makale",
+   "baslik": "GradKAN: Enhanced Kolmogorov–Arnold Networks With Adaptive Knot Allocation",
+   "yazarlar": "Kürşad Arslan, Emrah Dönmez",
+   "yer": "IEEE Access",
+   "yil": "2026",
+   "cilt": "14",
+   "sayi": "",
+   "sayfa": "112669-112680",
+   "doi": "10.1109/access.2026.3716130",
+   "url": "",
+   "indeks": "SCI-E",
+   "ozet": "",
+   "dil": "en"
+  },
+  {
+   "id": "y6",
+   "gizli": false,
+   "tur": "uluslararasi-bildiri",
+   "baslik": "Evaluating KAN and MLP in Regional Gas Consumption Forecasting Under GAN-Augmentation: A Study in Istanbul",
+   "yazarlar": "Kürşad Arslan, Emrah Dönmez",
+   "yer": "10th International Artificial Intelligence and Data Processing Symposium (IDAP), Malatya",
+   "yil": "2026",
+   "cilt": "",
+   "sayi": "",
+   "sayfa": "1-11",
+   "doi": "10.1109/idap71869.2026.11728228",
+   "url": "",
+   "indeks": "",
+   "ozet": "",
+   "dil": "en"
+  },
+  {
+   "id": "y1",
+   "gizli": false,
+   "tur": "uluslararasi-makale",
+   "baslik": "Natural Gas Consumption Forecasting with Kolmogorov–Arnold Networks: A Comparison with MLP",
+   "yazarlar": "Kürşad Arslan, Emrah Dönmez",
+   "yer": "Sakarya University Journal of Computer and Information Sciences",
+   "yil": "2025",
+   "cilt": "8",
+   "sayi": "4",
+   "sayfa": "773-784",
+   "doi": "10.35377/saucis...1759966",
+   "url": "https://dergipark.org.tr/en/pub/saucis/article/1759966",
+   "indeks": "TR Dizin",
+   "ozet": "",
+   "dil": "en"
+  },
+  {
+   "id": "y7",
+   "gizli": false,
+   "tur": "uluslararasi-bildiri",
+   "baslik": "Comparison of the Kolmogorov–Arnold Network Model and Conventional Neural Networks in Building Heating Load Prediction",
+   "yazarlar": "Kürşad Arslan, Emrah Dönmez",
+   "yer": "14th International Artemis Scientific Research Congress, Bükreş",
+   "yil": "2025",
+   "cilt": "",
+   "sayi": "",
+   "sayfa": "",
+   "doi": "",
+   "url": "https://www.researchgate.net/publication/398431765_Comparison_Of_The_Kolmogorov-Arnold_Network_Model_And_Conventional_Neural_Networks_In_Building_Heating_Load_Prediction",
+   "indeks": "",
+   "ozet": "",
+   "dil": "en"
+  },
+  {
+   "id": "y2",
+   "gizli": false,
+   "tur": "uluslararasi-makale",
+   "baslik": "The detection of unaccounted natural gas consumption: A neural networks and subscriber-based solution",
+   "yazarlar": "Kürşad Arslan, Mustafa Akpınar, M. Fatih Adak",
+   "yer": "Engineering Science and Technology, an International Journal",
+   "yil": "2024",
+   "cilt": "52",
+   "sayi": "",
+   "sayfa": "101669",
+   "doi": "10.1016/j.jestch.2024.101669",
+   "url": "",
+   "indeks": "SCI-E",
+   "ozet": "Energy is a paramount expense for nations, emphasizing the significance of energy access and conservation. This study proposes using neural networks and statistical methods to identify unaccounted natural gas consumption. Companies gauge gas usage through real-time calculations with A-type remote measurement stations (RMS-A) and monthly reflected bills. Unaccounted consumption, resulting in economic losses, stems from the disparity between these methods. The causes for this can include gas leaks, pressure changes, inactive subscribers, and faulty meters. This study focuses on unaccounted consumption at gas meters faulty meters. Big data, including subscriber data, meteorology, and calendar information, was used for predictions. Two neural network models estimated subscriber consumption, with gas meter replacement details influencing the predictions. Statistical techniques categorized subscribers based on MAPE values into safe, transition, and abnormal zones. Subscribers in the abnormal zone are pointed out to have a high risk of lost and unaccounted natural gas consumption.",
+   "dil": "en"
+  },
+  {
+   "id": "y3",
+   "gizli": false,
+   "tur": "uluslararasi-makale",
+   "baslik": "An Effective Feature Extraction Method for Olive Peacock Eye Leaf Disease Classification",
+   "yazarlar": "Aykut Diker, Abdullah Elen, Cemil Közkurt, Serhat Kılıçarslan, Emrah Dönmez, Kürşad Arslan, Emre Can Kuran",
+   "yer": "European Food Research and Technology",
+   "yil": "2024",
+   "cilt": "250",
+   "sayi": "1",
+   "sayfa": "287-299",
+   "doi": "10.1007/s00217-023-04386-8",
+   "url": "",
+   "indeks": "SCI-E",
+   "ozet": "Early diagnosis of plant diseases is one of the key elements determining plant productivity. The productivity and quality of plants are significantly reduced when plant diseases are not identified and prevented in a timely manner, which results in major financial losses for producers. Olive is a plant with high added value. While the fruit and oil of olive are consumed as food, its oil is used in cosmetics, medicine, etc. It is also used in industries. In addition, active substances such as oleuropein, triterpene, maslinic acid, and flavonoid found in olive leaves are also used in the pharmaceutical industry. Considering all these valuable uses of olive, the importance of productivity is understood. Plant diseases are one of the most significant factors affecting the yield of olives. Among these diseases, fungal disease called peacock eye can spread to the whole tree through the leaves. This disease causes reduced crop production, defoliation, and rot of tree branches. In this study, an efficient method was developed to detect peacock eye disease from olive leaves. In the first stage, an original dataset of healthy and diseased leaves was created. Then, by extracting deep features from this dataset with CNN models, diseased and healthy leaf classification was performed with the transfer learning approach. As a result of the experiments, very satisfactory results were obtained around 98.63%.",
+   "dil": "en"
+  },
+  {
+   "id": "y8",
+   "gizli": true,
+   "tur": "diger",
+   "baslik": "A Kolmogorov-Arnold Networks-Based Model for Forecasting of Natural Gas Consumption",
+   "yazarlar": "Kürşad Arslan, Emrah Dönmez",
+   "yer": "SSRN Electronic Journal (ön baskı)",
+   "yil": "2024",
+   "cilt": "",
+   "sayi": "",
+   "sayfa": "",
+   "doi": "10.2139/ssrn.5076735",
+   "url": "",
+   "indeks": "",
+   "ozet": "",
+   "dil": "en"
+  },
+  {
+   "id": "y4",
+   "gizli": false,
+   "tur": "tez",
+   "baslik": "Kayıp doğal gaz tüketiminin makine öğrenmesi ile tespiti: Sakarya örneği",
+   "yazarlar": "Kürşad Arslan",
+   "yer": "Yüksek lisans tezi, Sakarya Üniversitesi, Fen Bilimleri Enstitüsü, Bilgisayar ve Bilişim Mühendisliği Ana Bilim Dalı",
+   "yil": "2023",
+   "cilt": "",
+   "sayi": "",
+   "sayfa": "",
+   "doi": "",
+   "url": "https://acikerisim.sakarya.edu.tr/handle/20.500.12619/101821",
+   "indeks": "",
+   "ozet": "Enerji, dünya üzerindeki ülkelerin en fazla harcama yaptıkları alanlar arasında bulunmaktadır. Enerjiye ulaşabilmek kadar tedarik edilen veya üretilen enerji kaynaklarının yönetimi ve korunumu da oldukça önem arz etmektedir. Bu tez çalışması kapsamında, dünyadaki en önemli enerji kaynaklarının başında gelen doğal gazın hesapsız bir biçimde tüketimi tespit edilmeye çalışılmıştır. Bu durum, bir dağıtım şebekesinden tüketicilere gönderilen gaz miktarı ile tüketicilerin faturalarına yansıyan tüketim miktarları arasındaki fark olarak tanımlanmaktadır ve hem doğal gaz tedariği sağlayan firmaları hem de ülkeleri ekonomik olarak ciddi zararlara uğratmaktadır. İletim borularındaki sızıntılar, hava sıcaklığının değişimi, aktif olmayan tükeciler, ölçüm hataları ve arızalı olabilecek sayaçlar bu duruma neden olarak gösterilebilmektedir. Bu çalışmada, sayaçlardan kaynaklı olabilecek kayıp doğal gaz tüketimi üzerinde yoğunlaşılmıştır. Her bir doğal gaz abonesinin tüketimlerini tahmin eden modeller oluşturulmuş ve tüketimlerinde anormallik olan aboneler belirlenmeye çalışılmıştır...",
+   "dil": "tr"
+  }
+ ],
+ "sayfalar": []
+}
