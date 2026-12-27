@@ -1,6 +1,6 @@
 {
  "sema": 2,
- "guncelleme": "2026-12-27T18:17:22.715Z",
+ "guncelleme": "2026-12-27T18:38:47.222Z",
  "site": {
   "adres": "https://kursadarslan.github.io"
  },
@@ -11,7 +11,7 @@
   "kurum": "Bandırma Onyedi Eylül Üniversitesi",
   "birim": "Mühendislik ve Doğa Bilimleri Fakültesi, Yazılım Mühendisliği Bölümü",
   "tanitim": "",
-  "foto": "",
+  "foto": "assets/img/profil-my66z1ev.jpg",
   "alanlar": [
    "Yapay zeka",
    "Talep tahmini",
@@ -20,8 +20,7 @@
    "Bilgisayar yazılımı"
   ],
   "epostalar": [
-   "karslan [at] bandirma.edu.tr",
-   "kursadarslan34 [at] gmail.com"
+   "karslan [at] bandirma.edu.tr"
   ],
   "ofis": "Mühendislik ve Doğa Bilimleri Fakültesi, Merkezi Araştırma Lab., 1. Kat",
   "baglantilar": [
