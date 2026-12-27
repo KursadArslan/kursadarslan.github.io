@@ -1,6 +1,6 @@
 {
  "sema": 2,
- "guncelleme": "2026-12-27T18:15:31.942Z",
+ "guncelleme": "2026-12-27T18:17:22.715Z",
  "site": {
   "adres": "https://kursadarslan.github.io"
  },
@@ -903,23 +903,6 @@
   }
  ],
  "yayinlar": [
-  {
-   "id": "ymxyz8ugpp6n",
-   "tur": "uluslararasi-makale",
-   "baslik": "",
-   "yazarlar": "Kürşad Arslan",
-   "yer": "",
-   "yil": "2026",
-   "cilt": "",
-   "sayi": "",
-   "sayfa": "",
-   "doi": "",
-   "url": "",
-   "indeks": "",
-   "ozet": "",
-   "dil": "tr",
-   "gizli": false
-  },
   {
    "id": "y5",
    "gizli": false,
