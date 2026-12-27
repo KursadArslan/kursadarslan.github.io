@@ -1,6 +1,6 @@
 {
  "sema": 2,
- "guncelleme": "2026-12-27T18:50:17.534Z",
+ "guncelleme": "2026-12-27T18:54:00.418Z",
  "site": {
   "adres": "https://kursadarslan.github.io"
  },
@@ -27,7 +27,7 @@
    {
     "id": "b105",
     "ad": "YÖK Akademik",
-    "url": "https://akademik.yok.gov.tr/AkademikArama/AkademisyenGorevOgrenimBilgileri?islem=direct&authorId=A9B3A43C7F3147CC",
+    "url": "https://akademik.yok.gov.tr/academician-details?authorGuidId=A9B3A43C7F3147CC",
     "ad_en": "YÖK Academic"
    },
    {
