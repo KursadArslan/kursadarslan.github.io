@@ -8,16 +8,18 @@ document.querySelectorAll('.eposta').forEach(function (s) {
   a.textContent = adres;
   s.replaceChildren(a);
 });
+var TR = document.documentElement.lang === 'tr';
+var YAZI = TR ? ['Kopyala', 'Kopyalandı', 'Kopyalanamadı, metni seçin'] : ['Copy', 'Copied', 'Copy failed, select the text'];
 document.querySelectorAll('.bib pre').forEach(function (pre) {
   if (!navigator.clipboard) return;
   var b = document.createElement('button');
   b.type = 'button';
-  b.textContent = 'Kopyala';
+  b.textContent = YAZI[0];
   b.addEventListener('click', function () {
     navigator.clipboard.writeText(pre.textContent).then(function () {
-      b.textContent = 'Kopyalandı';
-      setTimeout(function () { b.textContent = 'Kopyala'; }, 1800);
-    }, function () { b.textContent = 'Kopyalanamadı, metni seçin'; });
+      b.textContent = YAZI[1];
+      setTimeout(function () { b.textContent = YAZI[0]; }, 1800);
+    }, function () { b.textContent = YAZI[2]; });
   });
   pre.after(b);
 });

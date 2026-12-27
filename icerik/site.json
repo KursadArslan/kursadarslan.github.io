@@ -1,6 +1,6 @@
 {
- "sema": 1,
- "guncelleme": "2026-12-22T17:20:30.706Z",
+ "sema": 2,
+ "guncelleme": "2026-12-27T18:15:31.942Z",
  "site": {
   "adres": "https://kursadarslan.github.io"
  },
@@ -28,7 +28,8 @@
    {
     "id": "b105",
     "ad": "YÖK Akademik",
-    "url": "https://akademik.yok.gov.tr/AkademikArama/AkademisyenGorevOgrenimBilgileri?islem=direct&authorId=A9B3A43C7F3147CC"
+    "url": "https://akademik.yok.gov.tr/AkademikArama/AkademisyenGorevOgrenimBilgileri?islem=direct&authorId=A9B3A43C7F3147CC",
+    "ad_en": "YÖK Academic"
    },
    {
     "id": "b106",
@@ -58,7 +59,8 @@
    {
     "id": "b111",
     "ad": "BANÜ Rehber",
-    "url": "https://rehber.bandirma.edu.tr/karslan"
+    "url": "https://rehber.bandirma.edu.tr/karslan",
+    "ad_en": "BANU Directory"
    },
    {
     "id": "b112",
@@ -80,6 +82,19 @@
     "ad": "Academia.edu",
     "url": "https://sakarya.academia.edu/KursadArslan"
    }
+  ],
+  "unvan_en": "Res. Asst.",
+  "gorev_en": "Research Assistant - Computer Engineer",
+  "kurum_en": "Bandırma Onyedi Eylül University",
+  "birim_en": "Faculty of Engineering and Natural Sciences, Department of Software Engineering",
+  "ofis_en": "Faculty of Engineering and Natural Sciences, Central Research Lab., 1st Floor",
+  "telefon": "0 266 606 3560",
+  "alanlar_en": [
+   "Artificial intelligence",
+   "Demand forecasting",
+   "Time series",
+   "Computer vision",
+   "Computer software"
   ]
  },
  "egitim": [
@@ -90,7 +105,10 @@
    "bitis": "",
    "kurum": "Bandırma Onyedi Eylül Üniversitesi",
    "birim": "Lisansüstü Eğitim Enstitüsü, Bilgisayar Mühendisliği Ana Bilim Dalı",
-   "danisman": "Emrah Dönmez"
+   "danisman": "Emrah Dönmez",
+   "derece_en": "PhD",
+   "kurum_en": "Bandırma Onyedi Eylül University",
+   "birim_en": "Graduate School, Department of Computer Engineering"
   },
   {
    "id": "e2",
@@ -99,7 +117,10 @@
    "bitis": "2023",
    "kurum": "Sakarya Üniversitesi",
    "birim": "Fen Bilimleri Enstitüsü, Bilgisayar Mühendisliği Ana Bilim Dalı",
-   "danisman": "Muhammed Fatih Adak, Mustafa Akpınar"
+   "danisman": "Muhammed Fatih Adak, Mustafa Akpınar",
+   "derece_en": "MSc",
+   "kurum_en": "Sakarya University",
+   "birim_en": "Institute of Natural Sciences, Department of Computer Engineering"
   },
   {
    "id": "e3",
@@ -108,7 +129,10 @@
    "bitis": "2020",
    "kurum": "İnönü Üniversitesi",
    "birim": "Mühendislik Fakültesi, Bilgisayar Mühendisliği",
-   "danisman": "Abdullah Erhan Akkaya"
+   "danisman": "Abdullah Erhan Akkaya",
+   "derece_en": "BSc",
+   "kurum_en": "İnönü University",
+   "birim_en": "Faculty of Engineering, Computer Engineering"
   }
  ],
  "duyurular": [],
@@ -127,17 +151,20 @@
     {
      "id": "d001",
      "metin": "Dosyalara @ogr.bandirma.edu.tr uzantılı kurumsal e-posta adresiniz ile erişebilirsiniz.",
-     "url": ""
+     "url": "",
+     "metin_en": "You can access the files with your institutional @ogr.bandirma.edu.tr email address."
     },
     {
      "id": "d002",
      "metin": "Uygulama grup listesine buradan ulaşabilirsiniz.",
-     "url": "https://drive.google.com/file/d/1zBZLQ8iuvuxu4KoyjtPoYCKwYsmVOSdT/view?usp=sharing"
+     "url": "https://drive.google.com/file/d/1zBZLQ8iuvuxu4KoyjtPoYCKwYsmVOSdT/view?usp=sharing",
+     "metin_en": "See the lab group list here."
     },
     {
      "id": "d003",
      "metin": "Uygulama takvimine buradan ulaşabilirsiniz.",
-     "url": "https://drive.google.com/file/d/1hhhUYBOlfNrrzRSsybmk7i2uUpjWrEAX/view?usp=sharing"
+     "url": "https://drive.google.com/file/d/1hhhUYBOlfNrrzRSsybmk7i2uUpjWrEAX/view?usp=sharing",
+     "metin_en": "See the lab schedule here."
     }
    ],
    "haftalar": [
@@ -170,9 +197,11 @@
       {
        "id": "m010",
        "ad": "Tercihen Online Java Derleyicisi",
-       "url": "https://www.onlinegdb.com/online_java_compiler#"
+       "url": "https://www.onlinegdb.com/online_java_compiler#",
+       "ad_en": "Online Java compiler (optional)"
       }
-     ]
+     ],
+     "baslik_en": "Required Software"
     },
     {
      "id": "h011",
@@ -185,7 +214,8 @@
        "ad": "C++/Pointer-Implementation",
        "url": "https://drive.google.com/drive/folders/1R-vKveY7ki6negXPK3mJenFkCI9dOMc2?usp=sharing"
       }
-     ]
+     ],
+     "baslik_en": "Lab 1: Introduction, Pointers and Implementation"
     },
     {
      "id": "h013",
@@ -196,7 +226,8 @@
       {
        "id": "m014",
        "ad": "JAVA e-Kitap",
-       "url": "https://drive.google.com/file/d/16rkbJkC24CenhVyVaUS_3A8XG013hKut/view?usp=sharing"
+       "url": "https://drive.google.com/file/d/16rkbJkC24CenhVyVaUS_3A8XG013hKut/view?usp=sharing",
+       "ad_en": "Java e-book"
       },
       {
        "id": "m015",
@@ -206,9 +237,11 @@
       {
        "id": "m016",
        "ad": "Uygulama Notu",
-       "url": "https://drive.google.com/file/d/19AiLk3uReK9MVCeySJv-NoLqVlZJ5Vfc/view?usp=sharing"
+       "url": "https://drive.google.com/file/d/19AiLk3uReK9MVCeySJv-NoLqVlZJ5Vfc/view?usp=sharing",
+       "ad_en": "Lab notes"
       }
-     ]
+     ],
+     "baslik_en": "Lab 2: Static Array Data Structure and Applications"
     },
     {
      "id": "h017",
@@ -219,9 +252,11 @@
       {
        "id": "m018",
        "ad": "Bağlı Liste-Implementation",
-       "url": "https://drive.google.com/drive/folders/1bwycWn0_WqwjivVzllGS8gPk1MV1I_4M?usp=drive_link"
+       "url": "https://drive.google.com/drive/folders/1bwycWn0_WqwjivVzllGS8gPk1MV1I_4M?usp=drive_link",
+       "ad_en": "Linked List Implementation"
       }
-     ]
+     ],
+     "baslik_en": "Lab 3: Linked List Data Structure: Definition, Properties and Applications"
     },
     {
      "id": "h019",
@@ -232,11 +267,14 @@
       {
        "id": "m020",
        "ad": "Yığın-Implementation",
-       "url": ""
+       "url": "",
+       "ad_en": "Stack Implementation"
       }
-     ]
+     ],
+     "baslik_en": "Lab 4: Stack Data Structure: Definition, Properties and Applications"
     }
-   ]
+   ],
+   "ad_en": "Data Structures"
   },
   {
    "id": "c023",
@@ -252,12 +290,14 @@
     {
      "id": "d021",
      "metin": "Dosyalara @ogr.bandirma.edu.tr uzantılı kurumsal e-posta adresiniz ile erişebilirsiniz.",
-     "url": ""
+     "url": "",
+     "metin_en": "You can access the files with your institutional @ogr.bandirma.edu.tr email address."
     },
     {
      "id": "d022",
      "metin": "Uygulama grup listesine buradan ulaşabilirsiniz.",
-     "url": "https://drive.google.com/file/d/12Dt6P9_NP_YIv4Bs9YpdJdwKH0DmyfMM/view?usp=drive_link"
+     "url": "https://drive.google.com/file/d/12Dt6P9_NP_YIv4Bs9YpdJdwKH0DmyfMM/view?usp=drive_link",
+     "metin_en": "See the lab group list here."
     }
    ],
    "haftalar": [
@@ -270,9 +310,11 @@
       {
        "id": "m025",
        "ad": "Temel tanımlamalar ve uygulamaları",
-       "url": "https://drive.google.com/file/d/12LwmWUSWbz0MYlBdheEZ-0F4aSJTvaJM/view?usp=sharing"
+       "url": "https://drive.google.com/file/d/12LwmWUSWbz0MYlBdheEZ-0F4aSJTvaJM/view?usp=sharing",
+       "ad_en": "Basic definitions and examples"
       }
-     ]
+     ],
+     "baslik_en": "01 - Basic Concepts and Features in Python"
     },
     {
      "id": "h026",
@@ -283,9 +325,11 @@
       {
        "id": "m027",
        "ad": "Fonksiyon tanımlama, kullanımı ve uygulamaları",
-       "url": "https://drive.google.com/file/d/1RumV6Zk67Cjr6uriSipv1APEkKxxXvKl/view?usp=sharing"
+       "url": "https://drive.google.com/file/d/1RumV6Zk67Cjr6uriSipv1APEkKxxXvKl/view?usp=sharing",
+       "ad_en": "Defining and using functions, with examples"
       }
-     ]
+     ],
+     "baslik_en": "02 - Functions"
     },
     {
      "id": "h028",
@@ -296,9 +340,11 @@
       {
        "id": "m029",
        "ad": "Liste, tuple, dictionary, koşul-döngü yapıları ve uygulamaları",
-       "url": "https://drive.google.com/file/d/1SyyUAaFNgROViOU-gapnNp_SYBCEb9WY/view?usp=sharing"
+       "url": "https://drive.google.com/file/d/1SyyUAaFNgROViOU-gapnNp_SYBCEb9WY/view?usp=sharing",
+       "ad_en": "Lists, tuples, dictionaries, conditionals and loops, with examples"
       }
-     ]
+     ],
+     "baslik_en": "03 - Lists, Tuples, Dictionaries, Conditionals and Loops"
     },
     {
      "id": "h030",
@@ -309,19 +355,23 @@
       {
        "id": "m031",
        "ad": "Part-1: Modül aktarımı, Class ve Constructor",
-       "url": "https://drive.google.com/drive/folders/1B-K5vL5TvOqDKjjFB7fpbLtiH7q3cIwQ?usp=sharing"
+       "url": "https://drive.google.com/drive/folders/1B-K5vL5TvOqDKjjFB7fpbLtiH7q3cIwQ?usp=sharing",
+       "ad_en": "Part 1: Importing modules, classes and constructors"
       },
       {
        "id": "m032",
        "ad": "Part-2: Encapsulation, Inheritance",
-       "url": "https://drive.google.com/drive/folders/1HKtndPNNCFtTqj9qTKZNswMA5tXHNfa3?usp=sharing"
+       "url": "https://drive.google.com/drive/folders/1HKtndPNNCFtTqj9qTKZNswMA5tXHNfa3?usp=sharing",
+       "ad_en": "Part 2: Encapsulation and inheritance"
       },
       {
        "id": "m033",
        "ad": "Tüm kodlar: OOP",
-       "url": "https://drive.google.com/drive/folders/1xVJxtXW3kBwLbV4ioWMINGZ8SBZ2Rk8r?usp=drive_link"
+       "url": "https://drive.google.com/drive/folders/1xVJxtXW3kBwLbV4ioWMINGZ8SBZ2Rk8r?usp=drive_link",
+       "ad_en": "All code: OOP"
       }
-     ]
+     ],
+     "baslik_en": "04 - Object-Oriented Programming Concepts"
     },
     {
      "id": "h034",
@@ -332,11 +382,14 @@
       {
        "id": "m035",
        "ad": "Proje ve Uygulama Takvimi",
-       "url": "https://drive.google.com/file/d/1xeVhgJanrq_Mv4OD3eVfKx4VN-YbGOMA/view?usp=sharing"
+       "url": "https://drive.google.com/file/d/1xeVhgJanrq_Mv4OD3eVfKx4VN-YbGOMA/view?usp=sharing",
+       "ad_en": "Project and lab schedule"
       }
-     ]
+     ],
+     "baslik_en": "05 - Project Assignment"
     }
-   ]
+   ],
+   "ad_en": "Object-Oriented Programming III"
   },
   {
    "id": "c047",
@@ -352,7 +405,8 @@
     {
      "id": "d046",
      "metin": "Dosyalara @ogr.bandirma.edu.tr uzantılı kurumsal e-posta adresiniz ile erişebilirsiniz.",
-     "url": ""
+     "url": "",
+     "metin_en": "You can access the files with your institutional @ogr.bandirma.edu.tr email address."
     }
    ],
    "haftalar": [
@@ -365,9 +419,11 @@
       {
        "id": "m049",
        "ad": "Grup listesi",
-       "url": "https://drive.google.com/file/d/12CVhbPA8K-paU8xdvAA5N7a-VuaR_6lP/view?usp=drive_link"
+       "url": "https://drive.google.com/file/d/12CVhbPA8K-paU8xdvAA5N7a-VuaR_6lP/view?usp=drive_link",
+       "ad_en": "Group list"
       }
-     ]
+     ],
+     "baslik_en": "Student Groups"
     },
     {
      "id": "h050",
@@ -378,9 +434,11 @@
       {
        "id": "m051",
        "ad": "Çok katmanlı sinir ağları ile XOR işleminin çözümü örneği",
-       "url": "https://drive.google.com/file/d/1BFnVGSvoS-NQUInOrYyZbno3sYcly-Nf/view?usp=sharing"
+       "url": "https://drive.google.com/file/d/1BFnVGSvoS-NQUInOrYyZbno3sYcly-Nf/view?usp=sharing",
+       "ad_en": "Example: solving XOR with a multilayer neural network"
       }
-     ]
+     ],
+     "baslik_en": "01 - Multilayer Neural Networks"
     },
     {
      "id": "h036",
@@ -391,9 +449,11 @@
       {
        "id": "m037",
        "ad": "Karınca kolonisi algoritması ve uygulaması: GSP çözümü örneği",
-       "url": "https://drive.google.com/drive/folders/1UFzGJx091ve7omHY8RUsxHElSjQ3VAkn?usp=sharing"
+       "url": "https://drive.google.com/drive/folders/1UFzGJx091ve7omHY8RUsxHElSjQ3VAkn?usp=sharing",
+       "ad_en": "Ant colony optimization: solving the traveling salesman problem"
       }
-     ]
+     ],
+     "baslik_en": "03 - Heuristic Algorithms: Ant Colony Optimization"
     },
     {
      "id": "h038",
@@ -404,9 +464,11 @@
       {
        "id": "m039",
        "ad": "AND-NAND işlemlerinin tek katmanlı sinir ağları ile çözümü örneği",
-       "url": "https://drive.google.com/drive/folders/1Z7QdYwbk1vxACTJiT3fGUyzRoqut08PM?usp=sharing"
+       "url": "https://drive.google.com/drive/folders/1Z7QdYwbk1vxACTJiT3fGUyzRoqut08PM?usp=sharing",
+       "ad_en": "Example: solving AND and NAND with a single-layer neural network"
       }
-     ]
+     ],
+     "baslik_en": "04 - Single-Layer Neural Network"
     },
     {
      "id": "h040",
@@ -417,9 +479,11 @@
       {
        "id": "m041",
        "ad": "XOR işleminin çok katmanlı sinir ağları ile çözümü örneği",
-       "url": "https://drive.google.com/drive/folders/1Z8kIQTM2H_SdTXO3aSN34qNerhlCW_Dv?usp=sharing"
+       "url": "https://drive.google.com/drive/folders/1Z8kIQTM2H_SdTXO3aSN34qNerhlCW_Dv?usp=sharing",
+       "ad_en": "Example: solving XOR with a multilayer neural network"
       }
-     ]
+     ],
+     "baslik_en": "05 - Multilayer Neural Network"
     },
     {
      "id": "h042",
@@ -430,9 +494,11 @@
       {
        "id": "m043",
        "ad": "GAN mimarisi ile sentetik veri üretimi: Sayısal ve görüntü verileri örneği",
-       "url": "https://drive.google.com/drive/folders/1ZUEWj5DmQLfNcw4aiHjvXYZC64crNIho?usp=sharing"
+       "url": "https://drive.google.com/drive/folders/1ZUEWj5DmQLfNcw4aiHjvXYZC64crNIho?usp=sharing",
+       "ad_en": "Synthetic data generation with GANs: numerical and image data examples"
       }
-     ]
+     ],
+     "baslik_en": "06 - Generative Adversarial Networks (GAN)"
     },
     {
      "id": "h044",
@@ -443,11 +509,14 @@
       {
        "id": "m045",
        "ad": "Rapor şablonunu buradan indirip doldurabilirsiniz.",
-       "url": "https://docs.google.com/document/d/1ZPVjwUn2J0LMTGr1BYE5rRSHX59KYrvV/edit?usp=sharing&ouid=102571526981262618419&rtpof=true&sd=true"
+       "url": "https://docs.google.com/document/d/1ZPVjwUn2J0LMTGr1BYE5rRSHX59KYrvV/edit?usp=sharing&ouid=102571526981262618419&rtpof=true&sd=true",
+       "ad_en": "Download and fill in the report template here."
       }
-     ]
+     ],
+     "baslik_en": "07 - Project Analysis Report Template"
     }
-   ]
+   ],
+   "ad_en": "Artificial Intelligence II"
   },
   {
    "id": "c054",
@@ -463,12 +532,14 @@
     {
      "id": "d052",
      "metin": "Dosyalara @ogr.bandirma.edu.tr uzantılı kurumsal e-posta adresiniz ile erişebilirsiniz.",
-     "url": ""
+     "url": "",
+     "metin_en": "You can access the files with your institutional @ogr.bandirma.edu.tr email address."
     },
     {
      "id": "d053",
      "metin": "Uygulama grup listesine buradan ulaşabilirsiniz.",
-     "url": "https://drive.google.com/file/d/1EMOZQ-pYy1kQt_MQPqLCsVpMsl4e662I/view?usp=sharing"
+     "url": "https://drive.google.com/file/d/1EMOZQ-pYy1kQt_MQPqLCsVpMsl4e662I/view?usp=sharing",
+     "metin_en": "See the lab group list here."
     }
    ],
    "haftalar": [
@@ -481,22 +552,26 @@
       {
        "id": "m056",
        "ad": "01-İstisna Yönetimi/Koleksiyonlar",
-       "url": "https://drive.google.com/file/d/1Tpcc4Rlufd9IqVeriTW5cemaaZ8EY-8R/view?usp=sharing"
+       "url": "https://drive.google.com/file/d/1Tpcc4Rlufd9IqVeriTW5cemaaZ8EY-8R/view?usp=sharing",
+       "ad_en": "01 - Exception Handling / Collections"
       },
       {
        "id": "m057",
        "ad": "02-Doküman-ArrayListler Part-1",
-       "url": "https://drive.google.com/file/d/1Thi3kengP25JqGspvqGHFk0CB9rxAtz5/view?usp=sharing"
+       "url": "https://drive.google.com/file/d/1Thi3kengP25JqGspvqGHFk0CB9rxAtz5/view?usp=sharing",
+       "ad_en": "02 - Document: ArrayLists, Part 1"
       },
       {
        "id": "m058",
        "ad": "03-Doküman-ArrayListler Part-2",
-       "url": "https://drive.google.com/file/d/1TlN00ZO_myW7yoBQ9BrKruL42Om95FML/view?usp=sharing"
+       "url": "https://drive.google.com/file/d/1TlN00ZO_myW7yoBQ9BrKruL42Om95FML/view?usp=sharing",
+       "ad_en": "03 - Document: ArrayLists, Part 2"
       },
       {
        "id": "m059",
        "ad": "04-Lab Föyü",
-       "url": "https://drive.google.com/file/d/1EnYlBqU6u34GPz63xPHiLAU3DYvcAumW/view?usp=sharing"
+       "url": "https://drive.google.com/file/d/1EnYlBqU6u34GPz63xPHiLAU3DYvcAumW/view?usp=sharing",
+       "ad_en": "04 - Lab Sheet"
       }
      ]
     },
@@ -509,7 +584,8 @@
       {
        "id": "m061",
        "ad": "01-Uygulama ve Cevaplar/ArrayList Kullanımı",
-       "url": "https://drive.google.com/file/d/1-1jnBRHx7B-c0HMUc0OFNvddl6QGk1ES/view?usp=sharing"
+       "url": "https://drive.google.com/file/d/1-1jnBRHx7B-c0HMUc0OFNvddl6QGk1ES/view?usp=sharing",
+       "ad_en": "01 - Exercises and Answers: Using ArrayList"
       }
      ]
     },
@@ -522,12 +598,14 @@
       {
        "id": "m063",
        "ad": "01-Uygulama ve Cevaplar/Sınıf ve Nesne Kavramları",
-       "url": "https://docs.google.com/document/d/1-vXuCyEf4jOFdA_3p-NhEdkAe7FtXK4q/edit?usp=sharing&ouid=102571526981262618419&rtpof=true&sd=true"
+       "url": "https://docs.google.com/document/d/1-vXuCyEf4jOFdA_3p-NhEdkAe7FtXK4q/edit?usp=sharing&ouid=102571526981262618419&rtpof=true&sd=true",
+       "ad_en": "01 - Exercises and Answers: Classes and Objects"
       },
       {
        "id": "m064",
        "ad": "02-Doküman-Sınıf ve Nesne Kavramları",
-       "url": "https://drive.google.com/file/d/10CRmPjFol2j7uYy3P_NyGwaUk82XebYH/view?usp=sharing"
+       "url": "https://drive.google.com/file/d/10CRmPjFol2j7uYy3P_NyGwaUk82XebYH/view?usp=sharing",
+       "ad_en": "02 - Document: Classes and Objects"
       }
      ]
     },
@@ -540,12 +618,14 @@
       {
        "id": "m066",
        "ad": "01-Uygulama ve Cevaplar/Sınıf ve Nesne Kavramları",
-       "url": "https://docs.google.com/document/d/16SSf-RgA55xMyIlNyYQrmwkiJ2XOjMZF/edit?usp=sharing&ouid=102571526981262618419&rtpof=true&sd=true"
+       "url": "https://docs.google.com/document/d/16SSf-RgA55xMyIlNyYQrmwkiJ2XOjMZF/edit?usp=sharing&ouid=102571526981262618419&rtpof=true&sd=true",
+       "ad_en": "01 - Exercises and Answers: Classes and Objects"
       },
       {
        "id": "m067",
        "ad": "02-Doküman-Sınıf ve Nesne Kavramları",
-       "url": "https://drive.google.com/file/d/17bwqagvb43gAssOLTc3wTROND2De2XUI/view?usp=sharing"
+       "url": "https://drive.google.com/file/d/17bwqagvb43gAssOLTc3wTROND2De2XUI/view?usp=sharing",
+       "ad_en": "02 - Document: Classes and Objects"
       }
      ]
     },
@@ -558,12 +638,14 @@
       {
        "id": "m069",
        "ad": "01-Uygulama ve Cevaplar/Static Sınıflar/Metotlar",
-       "url": "https://docs.google.com/document/d/17ba4JLI96LtXBb16-xNUWVJ-h0V98GdZ/edit?usp=sharing&ouid=102571526981262618419&rtpof=true&sd=true"
+       "url": "https://docs.google.com/document/d/17ba4JLI96LtXBb16-xNUWVJ-h0V98GdZ/edit?usp=sharing&ouid=102571526981262618419&rtpof=true&sd=true",
+       "ad_en": "01 - Exercises and Answers: Static Classes and Methods"
       },
       {
        "id": "m070",
        "ad": "02-Doküman-Soyut/Interface/UML Diyagramları",
-       "url": "https://drive.google.com/file/d/1ZYsKAJbzN-gVWj0Q-94l-pAxBRhJjK9c/view?usp=sharing"
+       "url": "https://drive.google.com/file/d/1ZYsKAJbzN-gVWj0Q-94l-pAxBRhJjK9c/view?usp=sharing",
+       "ad_en": "02 - Document: Abstract Classes, Interfaces and UML Diagrams"
       }
      ]
     },
@@ -576,12 +658,14 @@
       {
        "id": "m072",
        "ad": "01-Uygulama ve Cevaplar/Interface/Sınıf Tasarımı/Polimorfizm",
-       "url": "https://docs.google.com/document/d/1Q84SN49uYu69UhYx0_wvB4wpEXHbCuCD/edit?usp=sharing&ouid=102571526981262618419&rtpof=true&sd=true"
+       "url": "https://docs.google.com/document/d/1Q84SN49uYu69UhYx0_wvB4wpEXHbCuCD/edit?usp=sharing&ouid=102571526981262618419&rtpof=true&sd=true",
+       "ad_en": "01 - Exercises and Answers: Interfaces, Class Design and Polymorphism"
       },
       {
        "id": "m073",
        "ad": "02-Doküman-UML Diyagramları - Devamı",
-       "url": "https://drive.google.com/file/d/1ZaBe0V0WgpaLTcijt4Ny3fQ4qmlMGQ8q/view?usp=sharing"
+       "url": "https://drive.google.com/file/d/1ZaBe0V0WgpaLTcijt4Ny3fQ4qmlMGQ8q/view?usp=sharing",
+       "ad_en": "02 - Document: UML Diagrams, continued"
       }
      ]
     },
@@ -594,7 +678,8 @@
       {
        "id": "m075",
        "ad": "01-Uygulama ve Cevaplar/Delegate (Temsilci) Kullanımı",
-       "url": "https://docs.google.com/document/d/1XphU5T-PiLQ9YdwPX-uNmvhaKXBl7Y0B/edit?usp=sharing&ouid=102571526981262618419&rtpof=true&sd=true"
+       "url": "https://docs.google.com/document/d/1XphU5T-PiLQ9YdwPX-uNmvhaKXBl7Y0B/edit?usp=sharing&ouid=102571526981262618419&rtpof=true&sd=true",
+       "ad_en": "01 - Exercises and Answers: Using Delegates"
       }
      ]
     },
@@ -607,7 +692,8 @@
       {
        "id": "m077",
        "ad": "01-Uygulama ve Cevaplar/Olaylar (Events) Kullanımı",
-       "url": "https://docs.google.com/document/d/1ZtGyFPA2f-1x6yzHRazKar3vgAUpo130/edit?usp=sharing&ouid=102571526981262618419&rtpof=true&sd=true"
+       "url": "https://docs.google.com/document/d/1ZtGyFPA2f-1x6yzHRazKar3vgAUpo130/edit?usp=sharing&ouid=102571526981262618419&rtpof=true&sd=true",
+       "ad_en": "01 - Exercises and Answers: Using Events"
       }
      ]
     },
@@ -620,7 +706,8 @@
       {
        "id": "m079",
        "ad": "01-Uygulama ve Cevaplar/UML Uygulama",
-       "url": "https://docs.google.com/document/d/1exOEHHrZSQymsp6-sYtPjy8NYOw_1-4e/edit?usp=sharing&ouid=102571526981262618419&rtpof=true&sd=true"
+       "url": "https://docs.google.com/document/d/1exOEHHrZSQymsp6-sYtPjy8NYOw_1-4e/edit?usp=sharing&ouid=102571526981262618419&rtpof=true&sd=true",
+       "ad_en": "01 - Exercises and Answers: UML"
       }
      ]
     },
@@ -633,11 +720,13 @@
       {
        "id": "m081",
        "ad": "01-Uygulama ve Cevaplar/Generic Sınıflar",
-       "url": "https://docs.google.com/document/d/1lXQ61MHqZ5Af10zzQ5JwWBT_kyybpxz2/edit?usp=sharing&ouid=102571526981262618419&rtpof=true&sd=true"
+       "url": "https://docs.google.com/document/d/1lXQ61MHqZ5Af10zzQ5JwWBT_kyybpxz2/edit?usp=sharing&ouid=102571526981262618419&rtpof=true&sd=true",
+       "ad_en": "01 - Exercises and Answers: Generic Classes"
       }
      ]
     }
-   ]
+   ],
+   "ad_en": "Object-Oriented Programming II"
   },
   {
    "id": "c084",
@@ -653,12 +742,14 @@
     {
      "id": "d082",
      "metin": "Dosyalara @ogr.bandirma.edu.tr uzantılı kurumsal e-posta adresiniz ile erişebilirsiniz.",
-     "url": ""
+     "url": "",
+     "metin_en": "You can access the files with your institutional @ogr.bandirma.edu.tr email address."
     },
     {
      "id": "d083",
      "metin": "Uygulama grup listesine buradan ulaşabilirsiniz.",
-     "url": "https://drive.google.com/file/d/1EQ9zsv5DsutzZtrtPWA1wq_Zf8115c1-/view?usp=sharing"
+     "url": "https://drive.google.com/file/d/1EQ9zsv5DsutzZtrtPWA1wq_Zf8115c1-/view?usp=sharing",
+     "metin_en": "See the lab group list here."
     }
    ],
    "haftalar": [
@@ -671,22 +762,26 @@
       {
        "id": "m086",
        "ad": "01-Basit Doğrusal Regresyon",
-       "url": "https://drive.google.com/file/d/10cRVzZGCD5e13ogALCIDZs2HWLD_ubeq/view?usp=sharing"
+       "url": "https://drive.google.com/file/d/10cRVzZGCD5e13ogALCIDZs2HWLD_ubeq/view?usp=sharing",
+       "ad_en": "01 - Simple Linear Regression"
       },
       {
        "id": "m087",
        "ad": "02-Çoklu Regresyon",
-       "url": "https://drive.google.com/file/d/1K6LL45S1HQnqUXo9qQzr86Lh_X6_RZ7v/view?usp=sharing"
+       "url": "https://drive.google.com/file/d/1K6LL45S1HQnqUXo9qQzr86Lh_X6_RZ7v/view?usp=sharing",
+       "ad_en": "02 - Multiple Regression"
       },
       {
        "id": "m088",
        "ad": "03-Veri Seti-Part1",
-       "url": "https://drive.google.com/file/d/10aCJ088pZCownABi6W8g38nfg_II2Lh7/view?usp=sharing"
+       "url": "https://drive.google.com/file/d/10aCJ088pZCownABi6W8g38nfg_II2Lh7/view?usp=sharing",
+       "ad_en": "03 - Dataset, Part 1"
       },
       {
        "id": "m089",
        "ad": "04-Veri Seti-Part2",
-       "url": "https://drive.google.com/file/d/1KB2tUiaZGOxLL4TvVr2luopuCtm4Ixqh/view?usp=sharing"
+       "url": "https://drive.google.com/file/d/1KB2tUiaZGOxLL4TvVr2luopuCtm4Ixqh/view?usp=sharing",
+       "ad_en": "04 - Dataset, Part 2"
       }
      ]
     },
@@ -697,7 +792,8 @@
      "gizli": false,
      "materyaller": []
     }
-   ]
+   ],
+   "ad_en": "Artificial Intelligence I"
   },
   {
    "id": "c092",
@@ -713,7 +809,8 @@
     {
      "id": "d091",
      "metin": "Dosyalara @ogr.bandirma.edu.tr uzantılı kurumsal e-posta adresiniz ile erişebilirsiniz.",
-     "url": ""
+     "url": "",
+     "metin_en": "You can access the files with your institutional @ogr.bandirma.edu.tr email address."
     }
    ],
    "haftalar": [
@@ -801,10 +898,28 @@
      "gizli": false,
      "materyaller": []
     }
-   ]
+   ],
+   "ad_en": "Advanced Programming Techniques"
   }
  ],
  "yayinlar": [
+  {
+   "id": "ymxyz8ugpp6n",
+   "tur": "uluslararasi-makale",
+   "baslik": "",
+   "yazarlar": "Kürşad Arslan",
+   "yer": "",
+   "yil": "2026",
+   "cilt": "",
+   "sayi": "",
+   "sayfa": "",
+   "doi": "",
+   "url": "",
+   "indeks": "",
+   "ozet": "",
+   "dil": "tr",
+   "gizli": false
+  },
   {
    "id": "y5",
    "gizli": false,
@@ -871,7 +986,8 @@
    "url": "https://www.researchgate.net/publication/398431765_Comparison_Of_The_Kolmogorov-Arnold_Network_Model_And_Conventional_Neural_Networks_In_Building_Heating_Load_Prediction",
    "indeks": "",
    "ozet": "",
-   "dil": "en"
+   "dil": "en",
+   "yer_en": "14th International Artemis Scientific Research Congress, Bucharest"
   },
   {
    "id": "y2",
@@ -922,7 +1038,8 @@
    "url": "",
    "indeks": "",
    "ozet": "",
-   "dil": "en"
+   "dil": "en",
+   "yer_en": "SSRN Electronic Journal (preprint)"
   },
   {
    "id": "y4",
@@ -939,7 +1056,9 @@
    "url": "https://acikerisim.sakarya.edu.tr/handle/20.500.12619/101821",
    "indeks": "",
    "ozet": "Enerji, dünya üzerindeki ülkelerin en fazla harcama yaptıkları alanlar arasında bulunmaktadır. Enerjiye ulaşabilmek kadar tedarik edilen veya üretilen enerji kaynaklarının yönetimi ve korunumu da oldukça önem arz etmektedir. Bu tez çalışması kapsamında, dünyadaki en önemli enerji kaynaklarının başında gelen doğal gazın hesapsız bir biçimde tüketimi tespit edilmeye çalışılmıştır. Bu durum, bir dağıtım şebekesinden tüketicilere gönderilen gaz miktarı ile tüketicilerin faturalarına yansıyan tüketim miktarları arasındaki fark olarak tanımlanmaktadır ve hem doğal gaz tedariği sağlayan firmaları hem de ülkeleri ekonomik olarak ciddi zararlara uğratmaktadır. İletim borularındaki sızıntılar, hava sıcaklığının değişimi, aktif olmayan tükeciler, ölçüm hataları ve arızalı olabilecek sayaçlar bu duruma neden olarak gösterilebilmektedir. Bu çalışmada, sayaçlardan kaynaklı olabilecek kayıp doğal gaz tüketimi üzerinde yoğunlaşılmıştır. Her bir doğal gaz abonesinin tüketimlerini tahmin eden modeller oluşturulmuş ve tüketimlerinde anormallik olan aboneler belirlenmeye çalışılmıştır...",
-   "dil": "tr"
+   "dil": "tr",
+   "baslik_en": "Detection of lost natural gas consumption with machine learning: Sakarya case",
+   "yer_en": "Master's thesis, Sakarya University, Institute of Natural Sciences, Department of Computer and Information Engineering"
   }
  ],
  "sayfalar": []
